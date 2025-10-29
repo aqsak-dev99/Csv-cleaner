@@ -1,0 +1,7 @@
+Name , Age , Email , Country
+John Doe , 28 , john@example.com , USA
+Jane Smith , , jane.smith@example.com , UK
+John Doe , 28 , john@example.com , USA
+Bob Johnson , 35 , , Canada
+ , , ,
+Alice Brown , 30 , alice@example.com , Australia
