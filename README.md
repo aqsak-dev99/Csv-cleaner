@@ -86,7 +86,7 @@ bash
 Copy code
 test_files/after/
 🧠 Example Output
-yaml
+
 Copy code
 Cleaning: data1.csv
 Original rows: 250
