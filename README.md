@@ -32,13 +32,15 @@ It’s designed for data analysts, developers, and automation enthusiasts who wa
 Sceenshots:
 Before
 
-<img width="880" height="800" alt="Before CSV" src="https://github.com/user-attachments/assets/d676b0a5-cd28-4482-81ad-20b1d6f977c8" />
+<img width="963" height="631" alt="Before CSV" src="https://github.com/user-attachments/assets/ec57e512-26ec-401b-8744-44fcfc04babc" />
+
 
 
 After:
 
 
-<img width="880" height="800" alt="after CSV" src="https://github.com/user-attachments/assets/fde95413-e63a-4f46-8096-2480a661559b" />
+<img width="973" height="636" alt="after CSV" src="https://github.com/user-attachments/assets/00f78207-8898-465d-959c-73cb6f8a09ec" />
+
 
 
 
